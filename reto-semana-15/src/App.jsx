@@ -47,8 +47,7 @@ function App() {
         </div>
         
         <div className="hero-image-container">
-          <div className="price-tag">$50.00</div>
-          <img src="/slider1.jpg" alt="Hamburguesa Principal" className="hero-image" />
+          <img src="/slider1.png" alt="Hamburguesa Principal" className="hero-image" />
         </div>
       </section>
 

@@ -37,7 +37,7 @@ function Header({ cart, isCartOpen, setIsCartOpen, removeFromCart }) {
               <div key={item.id} className="cart-item">
                 <span className="cart-item-qty">{item.quantity}</span>
                 <span className="cart-item-name">{item.name}</span>
-                <span className="cart-item-price">${item.price * item.quantity}</span>
+                <span className="cart-item-price">${item.price}</span>
                 <span className="cart-item-delete" onClick={() => removeFromCart(item.id)}>
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
